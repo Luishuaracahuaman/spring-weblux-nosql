@@ -1,0 +1,4 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://luis:LQk9M2q6U8RNzUhy@cluster0.ymbrk7s.mongodb.net/00_luis_huaraca?retryWrites=true&w=majority
